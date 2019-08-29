@@ -1,8 +1,10 @@
 Initializer
+
 `HueRainbow(int speed)`
 Initialize a HueRainbow that will shift at set rate, realistically this should be between -20 and 20
 
 Functions
+
 `setHue(int hue)`
 Sets the starting hue, probably not needed since the hue shifts constantly
 
