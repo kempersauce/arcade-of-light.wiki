@@ -24,5 +24,5 @@ Enables variable shift rates based on a sin function
 `setWaveStats(int beats, int min, int max)`
 Customizes the sin function, Beats is how many waves per second, min is the min shift speed, max is the max shift speed
 
-'draw(Display* display)'
+`draw(Display* display)`
 Draws the rainbow
